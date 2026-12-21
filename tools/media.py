@@ -6,7 +6,6 @@
 unexplored Traditional Chinese maps) and en_out (upscaled English 1429 and 1453).
 <base_icon> is the icon.png of AzerothHDMap_HD_frFR: its flag and plaque text are replaced.
 """
-import math
 import os
 import sys
 
@@ -52,14 +51,9 @@ def make_icon():
     im = Image.open(BASE).convert("RGB")
     cx, cy, r, k = 889, 144, 85, 4                # the flag's disc, drawn 4x and scaled down
     n = 2 * r * k
-    flag = Image.new("RGB", (n, n), (254, 0, 0))
+    flag = Image.new("RGB", (n, n), (28, 58, 120))
     d = ImageDraw.Draw(flag)
-    d.rectangle((0, 0, n * .56, n * .54), fill=(0, 0, 149))
-    x, y, s = n * .33, n * .32, n * .17
-    d.polygon([(x + s * (1 if k % 2 == 0 else .6) * math.sin(k * math.pi / 12),
-                y - s * (1 if k % 2 == 0 else .6) * math.cos(k * math.pi / 12)) for k in range(24)], fill=(255, 255, 255))
-    d.ellipse((x - s * .57, y - s * .57, x + s * .57, y + s * .57), fill=(0, 0, 149))
-    d.ellipse((x - s * .5, y - s * .5, x + s * .5, y + s * .5), fill=(255, 255, 255))
+    d.text((n / 2, n / 2), "繁", font=ImageFont.truetype(FB, round(n * .62)), fill=(255, 226, 150), anchor="mm")
     m = Image.new("L", (n, n), 0)
     ImageDraw.Draw(m).ellipse((0, 0, n - 1, n - 1), fill=255)
     size = (2 * r, 2 * r)
