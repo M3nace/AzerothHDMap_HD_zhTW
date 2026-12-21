@@ -1,0 +1,4 @@
+__pycache__/
+upscale_in/
+upscale_out/
+*.zip

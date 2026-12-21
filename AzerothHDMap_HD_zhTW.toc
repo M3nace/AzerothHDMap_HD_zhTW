@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Azeroth HD Map - HD style (繁體中文)
+## Title-zhTW: Azeroth HD Map - HD 風格（繁體中文）
+## Notes: Traditional Chinese HD maps for Azeroth HD Map: the game's Traditional Chinese map art, upscaled 4x with Real-ESRGAN. Requires Azeroth HD Map.
+## Notes-zhTW: Azeroth HD Map 的繁體中文高畫質地圖：使用遊戲內建的繁體中文地圖，經 Real-ESRGAN 放大 4 倍。需要 Azeroth HD Map。
+## IconTexture: Interface\AddOns\AzerothHDMap\Media\icon
+## Author: M3nace
+## Version: @project-version@
+## Dependencies: AzerothHDMap
+## SavedVariables: AzerothHDMapTWDB
+
+Manifest.lua
+Language.lua

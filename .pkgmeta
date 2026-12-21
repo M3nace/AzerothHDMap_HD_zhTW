@@ -1,0 +1,12 @@
+package-as: AzerothHDMap_HD_zhTW
+
+manual-changelog:
+    filename: CHANGELOG.md
+    markup-type: markdown
+
+ignore:
+    - tools
+    - screenshots
+    - curseforge
+    - icon.png
+    - README.md
